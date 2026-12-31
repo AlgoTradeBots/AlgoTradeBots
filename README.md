@@ -8,8 +8,7 @@ Building high-speed, local-first trading bots and real-time arbitrage scanners f
 
 
 1. MULTI ARB SPREAD SCANNER (DEX ↔ CEX & CEX ↔ CEX)
-2.* 📺 **Watch Full Live Demo & Walkthrough on YouTube:** https://youtu.be/_olIQ7j3xHM?si=BfCPFlc6P5TihnCI
-
+2.* 📺 **Watch Full Live Demo & Walkthrough on YouTube:** https://youtu.be/_olIQ7j3xHM
 A high-speed, local real-time spread scanner built in Python using async requests and WebSockets. Runs 100% locally on macOS & Windows without exposing private keys or funds to third-party servers.
 • Real-Time WebSocket Engine: Live terminal table with color-coded statuses (SIGNAL (WS), SIGNAL (No Key), Contract OK, Monitor).
 • Smart Contract & Wallet Verification: Automated checks for matching token contracts, networks, and open deposit/withdrawal statuses (supports Read-Only API keys for Bybit, MEXC, Binance, OKX, plus public endpoints).
@@ -41,10 +40,6 @@ Automated cross-market execution suite combining real-time spread detection with
 ### 📬 Contact & Custom Development
 
 Looking for a ready-made scanner/bot or custom algorithm development tailored to your trading strategy?
-
-* 💬 **Telegram:** [@ira_ex](https://t.me) *(fastest response)*
-* 💼 **Freelancehunt Portfolio & Reviews:** [AlgoTradeBots Profile](https://freelancehunt.com)
-* 📺 **YouTube Channel & Demos:** [AlgoTradeBots YouTube](https://www.youtube.com/channel/UCBB8Amxl3wBkcOxY75NE6hw)
-
-
-
+💬 **Telegram:** https://t.me/ira_ex
+💼 **Freelancehunt Portfolio & Reviews:** https://freelancehunt.com/freelancer/AlgoTradeBots.html
+📺 **YouTube Channel & Demos:** https://youtube.com/channel/UCBB8Amxl3wBkcOxY75NE6hw
