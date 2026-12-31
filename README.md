@@ -33,8 +33,11 @@ Automated cross-market execution suite combining real-time spread detection with
 • Security First: Local execution only — no cloud storage of private keys; Read-Only API permissions for scanners.
 
 📬 Contact & Custom Development
+### 📬 Contact & Custom Development
 
 Looking for a ready-made scanner/bot or custom algorithm development tailored to your trading strategy?
-• 💬 Telegram: @ira_ex (fastest response)
-• 💼 Freelancehunt Portfolio & Reviews: AlgoTradeBots Profile
-• 📺 YouTube Channel & Demos: Watch Video Guide
+
+* 💬 **Telegram:** [@ira_ex](https://t.me) *(fastest response)*
+* 💼 **Freelancehunt Portfolio & Reviews:** [AlgoTradeBots Profile](https://freelancehunt.com)
+* 📺 **YouTube Channel & Demos:** [Watch Video Guide](https://youtu.be)
+
