@@ -1,6 +1,5 @@
-👋 Welcome to AlgoTradeBots
-
-Active Crypto Trader & Algorithmic Trading Developer
+<img width="2850" height="1288" alt="Снимок 28 12 2026 в 12 34" src="https://github.com/user-attachments/assets/eb63318a-adc7-4553-a58e-401103b4607d" /> *MULTI ARB SPREAD SCANNER — Live WebSocket terminal table: real-time DEX ↔ CEX & CEX ↔ CEX spreads, liquidity, and net profit estimates.*
+👋 Welcome to AlgoTradeBots. Active Crypto Trader & Algorithmic Trading Developer
 Building high-speed, local-first trading bots and real-time arbitrage scanners for CEX and DEX markets.
 
 🚀 Flagship Ready-Made Solutions
