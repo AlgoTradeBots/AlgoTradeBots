@@ -40,6 +40,12 @@ Automated cross-market execution suite combining real-time spread detection with
 ### 📬 Contact & Custom Development
 
 Looking for a ready-made scanner/bot or custom algorithm development tailored to your trading strategy?
+
+
 💬 **Telegram:** https://t.me/ira_ex
+
+
 💼 **Freelancehunt Portfolio & Reviews:** https://freelancehunt.com/freelancer/AlgoTradeBots.html
+
+
 📺 **YouTube Channel & Demos:** https://youtube.com/channel/UCBB8Amxl3wBkcOxY75NE6hw
